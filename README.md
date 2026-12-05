@@ -50,6 +50,10 @@ jupyter notebook
 - Evaluate once on the held-out test split and show example predictions (the notebook currently only draws ground-truth boxes).
 - Look at class balance across the five damage types and compare YOLOv8n with larger variants.
 
+## License
+
+MIT, see [LICENSE](LICENSE).
+
 ## Author
 
 Mark Ayman · [GitHub](https://github.com/Mark-be4o)
